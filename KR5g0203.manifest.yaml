@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5g0203/v1
+canonical_location: https://kanripo.org/bkk/KR5g0203/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 上清高上龜山玄籙
+  identifiers:
+    alt_id:
+    - DZ1394
+  date: '2015-08-29 02:59:57.584561'
+  source:
+    repository: kanripo
+    path: KR5g0203
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0203_000.yaml, hash: 'sha256:b0d4a5c971f2b03e2cc32adfaf4389cff850a3c18ebcf91d120ac2f5dad28ae3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0203_000.markers.yaml, hash: 'sha256:a07af43e850b6ccc9ccdd4a7e7b10734ff229631dbb8d4252d313697fac8434a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0203_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 4751
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:72d411743e58662bd605e6c3f3fb0964d52ab2c4ce7e09b9a300bdf9ede817fd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
