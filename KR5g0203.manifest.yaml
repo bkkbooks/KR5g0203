@@ -34,7 +34,7 @@ assets:
   parts:
   - {seq: 0, filename: KR5g0203_000.yaml, hash: 'sha256:92b7e883d9015bad56868f886961b7f29f318f340d2cbf04e737168274902a03'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5g0203_000.markers.yaml, hash: 'sha256:3c780bfc882e89c6f70c0ba3b0da346e4e99ad630adda0ee1ba1593c0021b189'}
+  - {seq: 0, role: markers, filename: assets/KR5g0203_000.markers.yaml, hash: 'sha256:5b4c3ec50e43449d21e59fcdb7a6c0d2711706b9f73a48f7362b8a9ece2b6c70'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:01a4549b3c3b4210052ddc830c73282e2f9122dae3eb5b8087aec933550825d0
+hash: sha256:94352d73810118a8db06a188feb348f7d51121538384a785d5326b36351c6dd5
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
